@@ -4,7 +4,8 @@
   "type": "module",
   "description": "NCAA basketball analytics project",
   "scripts": {
-    "start": "node src/index.js"
+    "start": "node src/index.js",
+    "dev": "vite --config frontend/vite.config.js --root frontend"
   },
   "dependencies": {
     "csv-parser": "^3.2.0",
